@@ -1,0 +1,20 @@
+{
+  "name": "voz-app",
+  "version": "1.0.0",
+  "description": "Voz - Voice the Change - A MERN stack social media app for social issues",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["mern", "social-media", "react", "nodejs", "mongodb", "express"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
